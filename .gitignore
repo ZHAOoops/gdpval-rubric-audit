@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.parquet
+*.jsonl
+.venv/
+dist/
+build/
+*.egg-info/
+.DS_Store
+gdpval_revised/
+gdpval_tier1/
+.cache/
